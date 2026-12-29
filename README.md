@@ -16,10 +16,10 @@ Repolink https://github.com/vishalyadav351/strava-fitness-data-analytics
  # 6 Coffee Shop Sales Analysis & Operational Dashboard
  Repolink https://github.com/vishalyadav351/Coffee-Shop-Sales-Analysis
 
- # Enterprise Bank Financial Performance & Customer Analytics Platform
+ # 7 Enterprise Bank Financial Performance & Customer Analytics Platform
  Repolink https://github.com/vishalyadav351/Banking-Customer-Intelligence-Dashboard
 
- # 6 student-analytics-app 
+ # 8 student-analytics-app 
 Repolink https://github.com/vishalyadav351/student-analytics-app
 DeployLink https://student-analytics-app-three.vercel.app/
  
